@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hackathon 2025</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+    }
+    header {
+      background: #007bff;
+      color: white;
+      padding: 20px;
+    }
+    section {
+      padding: 40px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      padding: 10px;
+    }
+    button {
+      padding: 10px 20px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Hackathon 2025 🚀</h1>
+    <p>Build, Innovate, and Create!</p>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>Join us for 24 hours of coding, learning, and fun!</p>
+    <button onclick="alert('Registration Coming Soon!')">Register</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Hackathon Team</p>
+  </footer>
+
+</body>
+</html>
